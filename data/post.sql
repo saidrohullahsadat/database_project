@@ -1,0 +1,7 @@
+CREATE TABLE post(
+    id INT NOT NULL PRIMARY KEY ,
+    post_time DATETIME2 DEFAULT CURRENT_TIMESTAMP,
+    post_type TEXT  NOT NULL,
+    FOREIGN KEY (user_id)  REFERENCES users(id)
+
+);
